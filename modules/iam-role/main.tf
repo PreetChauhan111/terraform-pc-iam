@@ -1,0 +1,34 @@
+module "iam_role" {
+  source  = "terraform-aws-modules/iam/aws//modules/iam-role"
+  version = "6.4.0"
+
+  create                          = var.create
+  name                            = var.name
+  use_name_prefix                 = var.use_name_prefix
+  description                     = var.description
+  path                            = var.path
+  max_session_duration            = var.max_session_duration
+  permissions_boundary            = var.permissions_boundary
+  policies                        = var.policies
+  create_instance_profile         = var.create_instance_profile
+  create_inline_policy            = var.create_inline_policy
+  inline_policy_permissions       = var.inline_policy_permissions
+  source_inline_policy_documents  = var.source_inline_policy_documents
+  override_inline_policy_documents = var.override_inline_policy_documents
+  trust_policy_permissions        = var.trust_policy_permissions
+  trust_policy_conditions         = var.trust_policy_conditions
+  enable_github_oidc              = var.enable_github_oidc
+  enable_bitbucket_oidc           = var.enable_bitbucket_oidc
+  enable_oidc                     = var.enable_oidc
+  enable_saml                     = var.enable_saml
+  github_provider                 = var.github_provider
+  oidc_provider_urls              = var.oidc_provider_urls
+  oidc_audiences                  = var.oidc_audiences
+  oidc_subjects                   = var.oidc_subjects
+  oidc_wildcard_subjects          = var.oidc_wildcard_subjects
+  oidc_account_id                 = var.oidc_account_id
+  saml_provider_ids               = var.saml_provider_ids
+  saml_endpoints                  = var.saml_endpoints
+  saml_trust_actions              = var.saml_trust_actions
+  tags                            = var.tags
+}
